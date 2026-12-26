@@ -1,0 +1,27 @@
+# Build & Release outputs
+/artifacts/
+**/bin/
+**/obj/
+/WorkshopLocal/
+*.dll
+*.pdb
+*.mdb
+*.deps.json
+
+# Logs, saves & user-local files
+*.log
+*.jsonl
+*.csv
+*.sav
+*.user
+*.suo
+.vs/
+.idea/
+.env*
+notes/local/
+backup/saves/
+logs/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
